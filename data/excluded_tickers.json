@@ -41,6 +41,11 @@
     "reason": "Yahoo returned no price data; not confirmed delisted",
     "retry_after": "2026-12-21"
   },
+  "ETWA.JK": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-07",
+    "reason": "Yahoo returned no price data; not confirmed delisted"
+  },
   "GAMA.JK": {
     "consecutive_failures": 2,
     "last_checked": "2026-11-21",
