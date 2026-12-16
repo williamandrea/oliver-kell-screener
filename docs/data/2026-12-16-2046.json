@@ -1,0 +1,1 @@
+{"date":"2026-12-16","scan_id":"2026-12-16-2046","scanned_at":"2026-12-16T20:46:00+07:00","rules_version":2,"summary":{"total_stocks":962,"valid_stocks":833,"passed":1,"missing_or_invalid":129,"temporarily_skipped":44},"stocks":[{"ticker":"FUJI","price":320.0,"ema10":312.8,"ema20":300.55,"ema20_5d_ago":291.42,"value_ma5_idr":7201698080.0,"avg_range_5d_pct":10.24,"ma20":305.9}]}

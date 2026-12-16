@@ -36,9 +36,10 @@
     "retry_after": "2026-12-21"
   },
   "EDGE.JK": {
-    "consecutive_failures": 1,
-    "last_checked": "2026-12-09",
-    "reason": "Yahoo returned no price data; not confirmed delisted"
+    "consecutive_failures": 2,
+    "last_checked": "2026-12-16",
+    "reason": "Yahoo returned no price data; not confirmed delisted",
+    "retry_after": "2027-01-15"
   },
   "ENVY.JK": {
     "consecutive_failures": 2,
@@ -231,6 +232,11 @@
     "last_checked": "2026-11-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
     "retry_after": "2026-12-21"
+  },
+  "TELE.JK": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-16",
+    "reason": "Yahoo returned no price data; not confirmed delisted"
   },
   "TOYS.JK": {
     "consecutive_failures": 2,
