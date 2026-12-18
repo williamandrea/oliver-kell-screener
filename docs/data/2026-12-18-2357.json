@@ -1,0 +1,1 @@
+{"date":"2026-12-18","scan_id":"2026-12-18-2357","scanned_at":"2026-12-18T23:57:31+07:00","rules_version":2,"summary":{"total_stocks":962,"valid_stocks":832,"passed":1,"missing_or_invalid":130,"temporarily_skipped":46},"stocks":[{"ticker":"MBMA","price":388.0,"ema10":387.65,"ema20":378.88,"ema20_5d_ago":372.11,"value_ma5_idr":35086185120.0,"avg_range_5d_pct":5.15,"ma20":380.0}]}
