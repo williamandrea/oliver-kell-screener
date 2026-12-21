@@ -1,39 +1,49 @@
 {
   "ARMY.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
+  },
+  "BOSS.JK": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-21",
+    "reason": "Yahoo returned no price data; not confirmed delisted"
   },
   "BTEL.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "CBMF.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "COWL.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "CPRI.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
+  },
+  "DEAL.JK": {
+    "consecutive_failures": 1,
+    "last_checked": "2026-12-21",
+    "reason": "Yahoo returned no price data; not confirmed delisted"
   },
   "DUCK.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "EDGE.JK": {
     "consecutive_failures": 2,
@@ -42,10 +52,10 @@
     "retry_after": "2027-01-15"
   },
   "ENVY.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "ETWA.JK": {
     "consecutive_failures": 2,
@@ -54,184 +64,184 @@
     "retry_after": "2027-01-07"
   },
   "GAMA.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "GOLL.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "HKMU.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "HOME.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "HOTL.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "IIKP.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "JSKY.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "KBRI.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "LCGP.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "LMAS.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "MABA.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "MAGP.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "META.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "MTRA.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "NUSA.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "OCAP.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "PLAS.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "POOL.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "POSA.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "PURE.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "RIMO.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "SBAT.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "SCPI.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "SIMA.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "SKYB.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "SMRU.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "SRIL.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "SUGI.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "TDPM.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "TECH.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "TELE.JK": {
     "consecutive_failures": 2,
@@ -240,39 +250,39 @@
     "retry_after": "2027-01-16"
   },
   "TOYS.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "TRAM.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "TRIL.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "TRIO.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "UNIT.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   },
   "WSKT.JK": {
-    "consecutive_failures": 2,
-    "last_checked": "2026-11-21",
+    "consecutive_failures": 3,
+    "last_checked": "2026-12-21",
     "reason": "Yahoo returned no price data; not confirmed delisted",
-    "retry_after": "2026-12-21"
+    "retry_after": "2027-01-20"
   }
 }

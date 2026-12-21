@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-21",
+  "scan_id": "2026-12-21-1642",
+  "scanned_at": "2026-12-21T16:42:31+07:00",
+  "total_stocks": 962,
+  "valid_stocks": 831,
+  "passed": 0,
+  "missing_or_invalid": 131,
+  "temporarily_skipped": 3,
+  "value_note": "5-day mean of close times Yahoo volume: approximate daily traded value",
+  "range_note": "5-day mean of (High - Low) / Low * 100",
+  "rules_version": 2
+}
