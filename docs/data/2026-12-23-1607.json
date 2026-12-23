@@ -1,0 +1,1 @@
+{"date":"2026-12-23","scan_id":"2026-12-23-1607","scanned_at":"2026-12-23T16:07:56+07:00","rules_version":2,"summary":{"total_stocks":962,"valid_stocks":829,"passed":1,"missing_or_invalid":133,"temporarily_skipped":48},"stocks":[{"ticker":"CYBR","price":372.0,"ema10":359.82,"ema20":357.66,"ema20_5d_ago":352.43,"value_ma5_idr":16368678720.0,"avg_range_5d_pct":5.2,"ma20":359.8}]}
